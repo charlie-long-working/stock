@@ -1,0 +1,12 @@
+{
+ "published_at": "2026-11-29T09:45:28+00:00",
+ "kb": 2504,
+ "sha256": "310f6fb402979d9d50ab076d8678f7f1a3c1d01dccb0e3ec41495a8d9e31ea2f",
+ "extra_pages": [
+  "reports/gsr-backtest",
+  "reports/m2-metals-oil",
+  "reports/silver-history"
+ ],
+ "generated_at": "29/11 16:45",
+ "errors": {}
+}
