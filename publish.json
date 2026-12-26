@@ -1,0 +1,14 @@
+{
+ "published_at": "2026-12-26T09:52:20+00:00",
+ "kb": 2688,
+ "sha256": "b60c537216850982fb493c3c17e28dac505eb742a9e57823417f9919511d5127",
+ "extra_pages": [
+  "reports/gsr-backtest",
+  "reports/m2-metals-oil",
+  "reports/silver-history"
+ ],
+ "generated_at": "26/12 16:45",
+ "errors": {
+  "crypto": "TimeoutExpired: Command '['/Users/namnguyen/Documents/Cursor/Trading-bot/.venv/bin/python', '/Users/namnguyen/Documents/Cursor/daily-brief/scripts/crypto_snapshot.py']' timed out after 420 seconds – đang hiển thị dữ liệu lần trước"
+ }
+}
